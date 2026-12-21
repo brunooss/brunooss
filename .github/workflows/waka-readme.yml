@@ -1,0 +1,29 @@
+name: Update WakaTime stats
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    env:
+      HAS_WAKATIME_KEY: ${{ secrets.WAKATIME_API_KEY != '' }}
+    steps:
+      - name: Skip when no WakaTime key is set
+        if: env.HAS_WAKATIME_KEY != 'true'
+        run: echo "WAKATIME_API_KEY secret is not set; skipping."
+
+      - name: Update WakaTime section in README
+        if: env.HAS_WAKATIME_KEY == 'true'
+        uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: true
+          SHOW_TOTAL: true
+          LANG_COUNT: 6
+          TIME_RANGE: last_7_days
