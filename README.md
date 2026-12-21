@@ -10,7 +10,7 @@ I’m a co-founder of [BOSS Solutions](https://bosssolutions.com.br), where I wo
 
 ### Technologies
 
-[![Technologies](https://skillicons.dev/icons?i=ts,react,tailwind,nodejs,express,nestjs,flutter,androidstudio,firebase,gcp,mongodb&perline=11)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=ts,react,tailwind,nodejs,express,nestjs,flutter,androidstudio,firebase,gcp,mongodb&perline=11" alt="Technologies" />
 
 - **Frontend:** TypeScript, React, Tailwind CSS
 - **Backend:** Node.js, Express, NestJS, REST APIs
@@ -20,7 +20,7 @@ I’m a co-founder of [BOSS Solutions](https://bosssolutions.com.br), where I wo
 ### GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=brunooss&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=brunooss&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunooss&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
 
